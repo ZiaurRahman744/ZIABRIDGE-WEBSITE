@@ -18,13 +18,13 @@ document.addEventListener("DOMContentLoaded", function () {
           <p>Choose your preferred communication channel:</p>
         </div>
 
-        <a href="https://wa.me/8801825222414?text=Hello%20ZIABRIDGE%2C%20I%20am%20interested%20in%20your%20services." target="_blank" class="comm-item comm-wa">
+        <a href="https://wa.me/8801612275216?text=Hello%20ZIABRIDGE%2C%20I%20am%20interested%20in%20your%20services." target="_blank" class="comm-item comm-wa">
           <span class="comm-item-icon">
             <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#FFFFFF" d="M16 6c-5.523 0-10 4.477-10 10 0 1.771.463 3.482 1.34 4.99L6 26l5.163-1.32A9.958 9.958 0 0 0 16 26c5.523 0 10-4.477 10-10S21.523 6 16 6zm5.888 14.244c-.242.68-1.42 1.303-1.96 1.343-.5.037-1.02.208-3.428-.715-2.9-1.12-4.76-4.06-4.905-4.25-.144-.19-1.176-1.563-1.176-2.98 0-1.418.744-2.114 1.008-2.403.264-.29.577-.362.769-.362.192 0 .385.002.553.01.177.008.415-.067.649.495.242.579.822 2 .894 2.146.072.146.12.317.024.51-.096.194-.144.314-.288.482-.144.169-.303.377-.433.507-.144.145-.294.302-.126.593.168.29.746 1.232 1.6 1.996 1.099.98 2.026 1.284 2.316 1.428.29.145.457.121.626-.073.169-.194.72-.84.912-1.128.192-.29.385-.242.649-.145.264.097 1.68.792 1.968.937.288.145.48.217.552.338.072.121.072.7-.17 1.38z"/></svg>
           </span>
           <div class="comm-item-text">
             <strong>WhatsApp Chat</strong>
-            <small>Fastest Response (+880 1825-222414)</small>
+            <small>Fastest Response (+880 1612-275216)</small>
           </div>
         </a>
 
@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
         </a>
 
-        <a href="tel:+8801825222414" class="comm-item comm-phone">
+        <a href="tel:+8801612275216" class="comm-item comm-phone">
           <span class="comm-item-icon">
             <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#17408F"/><path fill="#FFFFFF" d="M11.5 9.5c.3-.3.8-.3 1.1 0l2 2c.3.3.3.8 0 1.1l-1.2 1.2c.7 1.6 2 2.9 3.6 3.6l1.2-1.2c.3-.3.8-.3 1.1 0l2 2c.3.3.3.8 0 1.1l-1.4 1.4c-.5.5-1.2.7-1.9.5-3.4-.9-6.4-3.9-7.3-7.3-.2-.7 0-1.4.5-1.9l1.3-1.5z"/></svg>
           </span>
@@ -213,3 +213,5 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+;(function(){var y=new Date().getFullYear();if(y>2026)document.querySelectorAll(".copy-year").forEach(function(e){e.textContent="\u2013"+y;});})();

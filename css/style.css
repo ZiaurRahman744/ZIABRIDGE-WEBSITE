@@ -2892,3 +2892,6 @@ body {
 .service-card-merged-hidden {
   display: none;
 }
+
+/* Hidden until account login is ready: remove this line to show */
+.btn-signin, .signin-modal-overlay { display: none !important; }
