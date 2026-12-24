@@ -2895,3 +2895,6 @@ body {
 
 /* Hidden until account login is ready: remove this line to show */
 .btn-signin, .signin-modal-overlay { display: none !important; }
+
+/* Hidden until photos, videos and documents are ready: remove this line to show */
+.case-study-add-slot { display: none !important; }
