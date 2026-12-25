@@ -144,24 +144,26 @@
           <option>Other</option>
         </select>
       </div>
-      <div><label for="productCategory" id="productCategoryLabel">Product Category</label><input type="text" id="productCategory" name="productCategory" placeholder="e.g. Woven, Knit, Denim"></div>
+      <div><label for="productCategory" id="productCategoryLabel">Product Category</label><input type="text" id="productCategory" name="productCategory" data-label="Product" placeholder="e.g. Woven, Knit, Denim"></div>
     </div>
     <div class="form-row">
       <div>
         <label for="specificRequirement">Specific Requirement <span class="opt-tag">(Optional)</span></label>
-        <select id="specificRequirement" name="specificRequirement" disabled>
+        <select id="specificRequirement" name="specificRequirement" data-label="Requirement" disabled>
           <option value="">Select a service above first</option>
         </select>
       </div>
     </div>
     <div class="form-row">
-      <div><label for="orderQty">Order Quantity</label><input type="text" id="orderQty" name="orderQty" placeholder="e.g. 5000 pcs"></div>
+      <div><label for="orderQty">Order Quantity</label><input type="text" id="orderQty" name="orderQty" data-label="Quantity" placeholder="e.g. 5000 pcs"></div>
       <div><label for="fileUpload">File Upload (Tech Pack / Spec / Image)</label><input type="file" id="fileUpload" name="fileUpload" accept=".jpg,.jpeg,.png,.pdf,.doc,.docx"></div>
     </div>
+    <div class="form-row"><div data-service="Inspection" style="display:none"><label>Factory City &amp; Country</label><input type="text" data-label="Factory location"></div><div data-service="Inspection" style="display:none"><label>Inspection Type</label><select data-label="Inspection type"><option value="">Select</option><option>Pre-production</option><option>During production</option><option>Final random inspection</option><option>Not sure</option></select></div><div data-service="Inspection" style="display:none"><label>Preferred Inspection Date</label><input type="date" data-label="Inspection date"></div><div data-service="Sourcing" style="display:none"><label>Target Delivery Month</label><input type="month" data-label="Delivery month"></div></div>
     <div class="full-row">
       <label for="projectDetails">Project Details</label>
       <textarea id="projectDetails" name="projectDetails" placeholder="Describe your project requirement in detail"></textarea>
     </div>
+    <div class="full-row" style="margin:12px 0"><label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" class="consent-box" required style="width:auto;margin-top:4px"><span>I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a> and to my information being used to respond to my request.</span></label></div>
     <button type="submit" class="btn btn-primary btn-submit" id="contactSubmitBtn">Send Message</button>
     <div class="form-message" id="formMessage"></div>
   </form>
@@ -323,6 +325,7 @@
 <script src="../js/language-data.js"></script>
 <script src="../js/script.js"></script>
 <script src="../js/form-handler.js"></script>
+<script src="../js/forms-extra.js"></script>
 <script src="../js/live-communication.js"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {

@@ -202,7 +202,8 @@
         <textarea name="remarks" class="reg-textarea" placeholder="Tell us more about your capacity, requirements, or business goals..."></textarea>
       </div>
 
-      <div class="submit-btn-wrap">
+      <div class="full-row" style="margin:12px 0"><label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" class="consent-box" required style="width:auto;margin-top:4px"><span>I agree to the <a href="privacy-policy.html#join-network" target="_blank">Privacy Policy</a> and to my information being used to respond to my request.</span></label></div>
+    <div class="submit-btn-wrap">
         <button type="submit" id="submitRegBtn" class="btn-submit-reg">Submit Registration</button>
       </div>
 
@@ -281,6 +282,7 @@
 <script src="../js/live-communication.js"></script>
 <script src="../js/registration.js"></script>
 <script src="../js/form-handler.js"></script>
+<script src="../js/forms-extra.js"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     ziabridgePopulateCountrySelect(document.getElementById("regCountry"), "Bangladesh");

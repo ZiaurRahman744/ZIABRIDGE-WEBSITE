@@ -162,7 +162,6 @@ function saveFileToDrive(fileName, base64Data, fileType, leadId) {
   var decoded = Utilities.base64Decode(base64Data.split(',')[1] || base64Data);
   var blob = Utilities.newBlob(decoded, fileType || "application/octet-stream", leadId + "_" + fileName);
   var file = folder.createFile(blob);
-  file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
   return file.getUrl();
 }
 
