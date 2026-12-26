@@ -4,6 +4,7 @@ module.exports = function (eleventyConfig) {
   // from local testing), which meant most of the real site — every other
   // service page, and all 48 Knowledge topic pages — never made it into
   // the deployed build. Fixed: everything real now passes through as-is.
+  eleventyConfig.addPassthroughCopy("guide");
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
